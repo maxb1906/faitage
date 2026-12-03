@@ -1,0 +1,2 @@
+{"value":[{"id":"u1","userPrincipalName":"admin@pharmacie-exemple.be","isAdmin":true,"isMfaRegistered":false,"isMfaCapable":false,"methodsRegistered":[]},
+{"id":"u2","userPrincipalName":"anne@pharmacie-exemple.be","isAdmin":false,"isMfaRegistered":true,"isMfaCapable":true,"methodsRegistered":["microsoftAuthenticatorPush"]}]}

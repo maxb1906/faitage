@@ -1,0 +1,5 @@
+{"value":[
+ {"id":"u1","userPrincipalName":"admin@pharmacie-exemple.be","displayName":"Admin","accountEnabled":true,"userType":"Member","createdDateTime":"2022-01-10T09:00:00Z","assignedLicenses":[],"onPremisesSyncEnabled":null},
+ {"id":"u2","userPrincipalName":"anne@pharmacie-exemple.be","displayName":"Anne","accountEnabled":true,"userType":"Member","createdDateTime":"2022-01-10T09:00:00Z","assignedLicenses":[{"skuId":"sku1"}],"onPremisesSyncEnabled":true},
+ {"id":"u3","userPrincipalName":"presta_externe.be#EXT#@pharmacieexemple.onmicrosoft.com","displayName":"Prestataire","accountEnabled":true,"userType":"Guest","createdDateTime":"2023-05-01T09:00:00Z","assignedLicenses":[]}
+]}
