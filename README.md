@@ -1,4 +1,4 @@
-# Faîtage (nom provisoire)
+# Faîtage
 
 **Audit en lecture seule d'un tenant Microsoft 365 / Entra ID** — suite d'audit [Géomètre](https://github.com/maxb1906/geometre).
 
